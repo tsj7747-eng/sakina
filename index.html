@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سكينة | Sakina</title>
+<meta name="claude:search" content="Sales page for Sakina and Horizon, watch faces for Garmin watches. Visitors pick prayer-times mode or face-only mode, browse seven styles, see price and how to unlock. Sky-gradient page that follows the visitor's local time, Arabic with English toggle.">
+<meta name="description" content="سكينة: واجهة لساعات قارمن بمواقيت الصلاة والإقامة والهجري، أو واجهة فقط بسماء تتلوّن مع يومك. Sakina & Horizon watch faces for Garmin.">
+<meta property="og:title" content="سكينة | Sakina — واجهة لساعات قارمن">
+<meta property="og:description" content="مواقيت الصلاة أو واجهة فقط. سماء حيّة، شمس وقمر، ثمان بيانات. تجربة مجانية 3 أيام.">
+<meta property="og:image" content="img/og.png">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed: a calm product poster
+   IDEA the Horizon face itself: the page is a sky that follows the visitor's real time of day
+   PICTURE the real watch face rendered large inside a drawn bezel, sitting on dunes under that sky
+   COLOUR sky gradient by period (dawn indigo, day blue, gold hour, night), sand #c9a46a, gold #ffc857, ink white on sky
+   TYPE Readex Pro (Arabic + Latin) 700 display + 400 text
+   LAYOUT laptop: watch right over dunes, title/choice left; phone: title, watch, choice, then sections */
+:root{--sky1:#0b1430;--sky2:#24305e;--sand:#c9a46a;--sand2:#8a6a3c;--gold:#ffc857;--ink:#fff;--soft:#c8cfe6;--card:rgba(255,255,255,.07);--line:rgba(255,255,255,.16);--bg:#0a0f22}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Readex Pro",Tahoma,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin-inline:auto}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px max(5vw,16px);position:relative;z-index:3}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px}
+.brand img{width:34px;height:34px;border-radius:50%}
+.lang{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:8px 16px;font:inherit;font-size:15px;cursor:pointer}
+.lang:hover{background:var(--card)}
+.hero{position:relative;background:linear-gradient(180deg,var(--sky1),var(--sky2) 70%,var(--sky3,#5a4a6e));overflow:hidden;transition:background 1s}
+.stars{position:absolute;inset:0;pointer-events:none;opacity:var(--stars,1)}
+.dunes{position:absolute;left:0;bottom:0;width:100%;height:30%;pointer-events:none}
+.heroin{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);grid-template-areas:"t w" "c w";column-gap:clamp(24px,4vw,64px);row-gap:0;align-items:center;padding:clamp(12px,3vw,40px) max(5vw,16px) clamp(60px,8vw,120px)}
+.t{grid-area:t;align-self:end}.c{grid-area:c;align-self:start}.w{grid-area:w}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.08;letter-spacing:-.01em;margin:0 0 14px;font-weight:700}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--soft);max-width:34em;margin:0 0 26px}
+.choose{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:560px}
+.opt{background:rgba(10,15,34,.45);border:1.5px solid var(--line);border-radius:18px;padding:16px;text-align:start;color:var(--ink);font:inherit;cursor:pointer;backdrop-filter:blur(6px)}
+.opt b{display:block;font-size:18px;margin-bottom:4px}
+.opt span{font-size:14.5px;color:var(--soft);line-height:1.5;display:block}
+.opt[aria-pressed=true]{border-color:var(--gold);background:rgba(255,200,87,.12)}
+.opt:hover{border-color:var(--gold)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 24px;font-weight:600;text-decoration:none;font-size:16px;white-space:nowrap}
+.btn.gold{background:var(--gold);color:#1b1406}
+.btn.ghost{border:1.5px solid var(--line)}
+.btn:hover{filter:brightness(1.08)}
+.note{font-size:14px;color:var(--soft);margin-top:12px}
+.watch{position:relative;width:min(100%,460px);aspect-ratio:1;margin-inline:auto}
+.bezel{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 35% 25%,#6b6f78,#2b2e35 45%,#15171b 70%);box-shadow:0 30px 60px rgba(0,0,0,.45),inset 0 2px 3px rgba(255,255,255,.25)}
+.bezel::after{content:"";position:absolute;inset:5.5%;border-radius:50%;background:#000;box-shadow:inset 0 0 0 2px #3a3d44}
+.btnw{position:absolute;width:4.5%;height:11%;background:linear-gradient(90deg,#2b2e35,#5a5e66);border-radius:4px}
+.screen{position:absolute;inset:8.5%;border-radius:50%;overflow:hidden;z-index:2}
+.screen img{width:100%;height:100%;object-fit:cover;transition:opacity .45s}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:18px;flex-wrap:wrap}
+.dots button{width:12px;height:12px;border-radius:50%;border:0;background:rgba(255,255,255,.3);cursor:pointer;padding:0}
+.dots button[aria-current=true]{background:var(--gold);width:28px;border-radius:6px}
+.cap{text-align:center;color:var(--soft);font-size:15px;margin-top:10px;min-height:1.6em}
+h2{font-size:clamp(28px,3.4vw,42px);line-height:1.15;margin:0 0 12px;font-weight:700}
+.sub{color:var(--soft);margin:0 0 32px;max-width:40em}
+.sand{background:linear-gradient(180deg,#14182c,#1b1a24)}
+.styles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:22px}
+.st{text-align:center}
+.st img{width:100%;aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 6px #22252c,0 0 0 8px #3a3d44,0 16px 30px rgba(0,0,0,.4);background:#000}
+.st b{display:block;margin-top:16px;font-size:16px}
+.st span{font-size:14px;color:var(--soft)}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.f h3{margin:0 0 6px;font-size:18px}
+.f p{margin:0;color:var(--soft);font-size:15.5px}
+.f svg{width:34px;height:34px;margin-bottom:10px}
+.mode-pray .only-face{display:none}.mode-face .only-pray{display:none}
+.price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.tag{background:linear-gradient(160deg,#2a2440,#1a1830);border:1.5px solid var(--gold);border-radius:24px;padding:28px}
+.big{font-size:clamp(44px,6vw,64px);font-weight:700;line-height:1;white-space:nowrap}
+.big s{font-size:.45em;color:var(--soft);font-weight:400;margin-inline-start:10px}
+.tag ul{padding-inline-start:20px;margin:18px 0 0;color:var(--soft)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--card);border:1px solid var(--gold);display:grid;place-items:center;font-weight:700;color:var(--gold)}
+.steps b{display:block}
+.steps span{color:var(--soft);font-size:15.5px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px}
+details p{color:var(--soft);margin:10px 0 0}
+.devices{color:var(--soft);font-size:15px}
+footer{background:#070a18;color:var(--soft);font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+[lang=en] .ar,[lang=ar] .en{display:none}
+@media(max-width:860px){.heroin{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "w" "c";row-gap:22px}.watch{width:min(86vw,380px)}.feat{grid-template-columns:minmax(0,1fr)}.price{grid-template-columns:minmax(0,1fr)}.dunes{height:22%}}
+@media(min-width:600px) and (max-width:860px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.choose{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.screen img,.hero{transition:none}}
+</style>
+</head>
+<body class="mode-pray">
+
+
+<header class="hero" id="hero">
+<nav>
+  <div class="brand"><img src="img/icon.png" alt=""><span class="ar">سكينة</span><span class="en">Sakina · Horizon</span></div>
+  <button class="lang" id="langBtn" type="button">English</button>
+</nav>
+  <svg class="stars" id="stars" aria-hidden="true"></svg>
+  <svg class="dunes" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 140 C 200 80 380 170 600 120 S 1000 60 1200 130 V300 H0Z" fill="#8a6a3c" opacity=".55"/>
+    <path d="M0 200 C 260 150 420 230 700 185 S 1050 150 1200 200 V300 H0Z" fill="#b48c55"/>
+    <path d="M0 255 C 300 225 600 280 900 245 S 1150 235 1200 250 V300 H0Z" fill="#0a0f22"/>
+  </svg>
+  <div class="wrap heroin">
+    <div class="t">
+      <h1><span class="ar">ساعتك تعرف<br>وقتك وسماءك</span><span class="en">A face that<br>follows your sky</span></h1>
+      <p class="lead">
+        <span class="ar only-pray">واجهة لساعات قارمن: الصلاة الجاية وكم باقي، الإقامة، التاريخ الهجري، وتنبيه بالاهتزاز عند الأذان. وحولها بياناتك الصحية برموز أنيقة.</span>
+        <span class="ar only-face">نفس الواجهة بدون مواقيت: سماء تتلوّن مع يومك، شمس تمشي من الشروق للغروب، وقمر بطوره الحقيقي في الليل. وحولها بياناتك الصحية.</span>
+        <span class="en only-pray">For Garmin watches: next prayer with countdown, iqama, Hijri date and a vibration alert at adhan, framed by your health data as clean icons.</span>
+        <span class="en only-face">The same face without prayer times: a sky that shifts with your day, the sun travelling from sunrise to sunset, and the real moon phase at night.</span>
+      </p>
+    </div>
+    <div class="c">
+      <div class="choose" role="group" aria-label="mode">
+        <button class="opt" id="mPray" type="button" aria-pressed="true"><b class="ar">أبيها بمواقيت الصلاة</b><b class="en">With prayer times</b><span class="ar">سكينة: أذان، إقامة، هجري، 15 طريقة حساب</span><span class="en">Sakina: adhan, iqama, Hijri, 15 methods</span></button>
+        <button class="opt" id="mFace" type="button" aria-pressed="false"><b class="ar">أبي الواجهة فقط</b><b class="en">Just the watch face</b><span class="ar">Horizon: سماء، شمس وقمر، شروق وغروب</span><span class="en">Horizon: sky, sun & moon, sunrise & sunset</span></button>
+      </div>
+      <div class="cta">
+        <a class="btn gold" id="storeBtn" href="https://apps.garmin.com/search?keyword=sakina" target="_blank" rel="noopener"><span class="ar">جرّبها مجانًا 3 أيام</span><span class="en">Free 3-day trial</span></a>
+        <a class="btn ghost" href="#price"><span class="ar">السعر والتفعيل</span><span class="en">Price & unlock</span></a>
+      </div>
+      <p class="note"><span class="ar">تقدر تغيّر رأيك أي وقت: «الوضع» في الإعدادات يشغّل المواقيت أو يطفيها.</span><span class="en">Change your mind anytime: Settings → Mode turns prayer times on or off.</span></p>
+    </div>
+    <div class="w">
+      <div class="watch" aria-live="polite">
+        <div class="btnw" style="left:-2.6%;top:30%"></div><div class="btnw" style="left:-2.6%;top:58%"></div>
+        <div class="btnw" style="right:-2.6%;top:30%;transform:scaleX(-1)"></div><div class="btnw" style="right:-2.6%;top:58%;transform:scaleX(-1)"></div>
+        <div class="bezel"></div>
+        <div class="screen"><img id="shot" src="img/ar_horizon.png" alt="سكينة على ساعة قارمن"></div>
+      </div>
+      <div class="dots" id="dots"></div>
+      <div class="cap" id="cap"></div>
+    </div>
+  </div>
+</header>
+
+<section class="band sand" id="styles">
+  <div class="wrap">
+    <h2><span class="ar">سبعة أشكال في واجهة وحدة</span><span class="en">Seven styles in one face</span></h2>
+    <p class="sub"><span class="ar">من الكلاسيكي بدوائره الفرعية إلى نقشة السدو النجدية إلى الأفق. اختر الشكل واللون من تطبيق Garmin Connect.</span><span class="en">From the Classic with sub-dials to the Najdi Sadu pattern to Horizon. Pick style and colour in the Garmin Connect app.</span></p>
+    <div class="styles" id="gallery"></div>
+  </div>
+</section>
+
+<section class="band" id="features" style="background:#0d1228">
+  <div class="wrap">
+    <h2><span class="ar">كل اللي تحتاجه، بدون زحمة</span><span class="en">Everything you need, nothing you don't</span></h2>
+    <p class="sub"><span class="ar">صُممت لشاشات AMOLED الكبيرة وتشتغل على شاشات MIP بعد.</span><span class="en">Built for large AMOLED screens, works on MIP screens too.</span></p>
+    <div class="feat">
+      <div class="f only-pray"><svg viewBox="0 0 34 34" fill="none" stroke="#ffc857" stroke-width="2"><path d="M17 4c-5 4-8 7-8 12h16c0-5-3-8-8-12zM7 16h20v14H7zM14 30v-6a3 3 0 016 0v6"/></svg><h3 class="ar">الصلاة الجاية دائمًا أمامك</h3><h3 class="en">Next prayer, always in view</h3><p class="ar">اسمها ووقتها وكم باقي، وتوهّج قبلها بربع ساعة، وشاشة «حان وقت صلاة…» عند دخول الوقت.</p><p class="en">Name, time and countdown, a gentle glow 15 minutes before, and an "It's time for…" screen.</p></div>
+      <div class="f only-pray"><svg viewBox="0 0 34 34" fill="none" stroke="#ffc857" stroke-width="2"><circle cx="17" cy="17" r="12"/><path d="M17 10v7l5 3"/></svg><h3 class="ar">الإقامة بعد الأذان</h3><h3 class="en">Iqama countdown</h3><p class="ar">عدّ تنازلي للإقامة بمدة تختارها لكل صلاة. وتطبيق «منبّه سكينة» المجاني يهتز عند الأذان والإقامة.</p><p class="en">Countdown to iqama with your own delay per prayer. The free Sakina Alert app vibrates at adhan and iqama.</p></div>
+      <div class="f only-face"><svg viewBox="0 0 34 34" fill="none" stroke="#ffc857" stroke-width="2"><path d="M4 24a13 13 0 0126 0M2 28h30"/><circle cx="17" cy="14" r="3"/></svg><h3 class="ar">سماء تمشي مع يومك</h3><h3 class="en">A sky that moves with you</h3><p class="ar">الألوان تتغير من الفجر للظهر للغروب للّيل، والشمس على قوس بين الشروق والغروب.</p><p class="en">Colours change from dawn to noon to golden hour to night; the sun rides an arc between sunrise and sunset.</p></div>
+      <div class="f only-face"><svg viewBox="0 0 34 34" fill="none" stroke="#ffc857" stroke-width="2"><path d="M22 5a12 12 0 100 24A10 10 0 0122 5z"/></svg><h3 class="ar">القمر بطوره الحقيقي</h3><h3 class="en">The real moon phase</h3><p class="ar">في الليل يطلع القمر بشكله الحقيقي الليلة بين النجوم، وعدّ تنازلي للشروق أو الغروب.</p><p class="en">At night the moon shows tonight's real phase among the stars, with a countdown to sunrise or sunset.</p></div>
+      <div class="f"><svg viewBox="0 0 34 34" fill="none" stroke="#ffc857" stroke-width="2"><path d="M17 29s-11-6.5-11-14a6 6 0 0111-3.4A6 6 0 0128 15c0 7.5-11 14-11 14z"/></svg><h3 class="ar">ثمان بيانات برموز</h3><h3 class="en">Eight icon complications</h3><p class="ar">الخطوات، السعرات، النبض، طاقة الجسم، الإجهاد، البطارية، الأدوار، الشروق والغروب، الارتفاع. ترتّبها بنفسك.</p><p class="en">Steps, calories, heart rate, Body Battery, stress, battery, floors, sunrise/sunset, altitude. Arrange them yourself.</p></div>
+      <div class="f"><svg viewBox="0 0 34 34" fill="none" stroke="#ffc857" stroke-width="2"><circle cx="17" cy="17" r="12"/><path d="M5 17h24M17 5c4 4 4 20 0 24M17 5c-4 4-4 20 0 24"/></svg><h3 class="ar">لكل العالم، 11 لغة</h3><h3 class="en">Worldwide, 11 languages</h3><p class="ar">العربية، English، Français، Türkçe، Melayu، Indonesia، اردو، فارسی، Русский، Deutsch، Español. وGPS تلقائي أو 87 مدينة.</p><p class="en">Arabic, English, French, Turkish, Malay, Indonesian, Urdu, Persian, Russian, German, Spanish. Automatic GPS or 87 cities.</p></div>
+      <div class="f only-pray"><svg viewBox="0 0 34 34" fill="none" stroke="#ffc857" stroke-width="2"><path d="M24 6a11 11 0 100 22 9 9 0 010-22z"/><path d="M8 8l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/></svg><h3 class="ar">هجري وميلادي</h3><h3 class="en">Hijri and Gregorian</h3><p class="ar">أم القرى وغيرها من 15 طريقة حساب، والعصر حنفي أو جمهور، وتعديل كل صلاة بالدقائق.</p><p class="en">Umm al-Qura and 14 other methods, Hanafi or Shafi Asr, per-prayer minute adjustments.</p></div>
+      <div class="f only-face"><svg viewBox="0 0 34 34" fill="none" stroke="#ffc857" stroke-width="2"><rect x="6" y="6" width="22" height="22" rx="4"/><path d="M11 17h12M17 11v12"/></svg><h3 class="ar">بدون أي صلاة</h3><h3 class="en">No prayer content</h3><p class="ar">Horizon ما فيه مواقيت ولا أذان. وإذا حبيت تضيفها يومًا، كود واحد يفتح سكينة بعد.</p><p class="en">Horizon shows no prayer times or adhan. If you ever want them, the same code unlocks Sakina too.</p></div>
+      <div class="f"><svg viewBox="0 0 34 34" fill="none" stroke="#ffc857" stroke-width="2"><rect x="9" y="4" width="16" height="26" rx="3"/><path d="M14 25h6"/></svg><h3 class="ar">يحمي شاشة AMOLED</h3><h3 class="en">Kind to AMOLED</h3><p class="ar">وضع دائم التشغيل خافت يتحرك بكسلًا كل دقيقة، بدون حرق للشاشة وبدون استهلاك للبطارية.</p><p class="en">A dim always-on mode that shifts a pixel each minute: no burn-in, light on battery.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sand" id="price">
+  <div class="wrap price">
+    <div class="tag">
+      <h2 style="margin-bottom:6px"><span class="ar">دفعة وحدة</span><span class="en">One payment</span></h2>
+      <div class="big"><span class="ar">15 ريال<s>19</s></span><span class="en">$3.99<s>$4.99</s></span></div>
+      <p class="note"><span class="ar">سعر الإطلاق حتى بداية رمضان 1448.</span><span class="en">Launch price until the start of Ramadan 1448.</span></p>
+      <ul>
+        <li class="ar">كود واحد يفتح سكينة وHorizon على ساعتك</li><li class="en">One code unlocks both Sakina and Horizon on your watch</li>
+        <li class="ar">تحديثات مدى الحياة</li><li class="en">Lifetime updates</li>
+        <li class="ar">غيّرت ساعتك؟ نرسل لك كود جديد مجانًا</li><li class="en">New watch? We send a new code free</li>
+        <li class="ar">«منبّه سكينة» مجاني</li><li class="en">Sakina Alert is free</li>
+      </ul>
+      <div class="cta">
+        <a class="btn gold" id="waBtn" href="https://wa.me/966535677847" target="_blank" rel="noopener"><span class="ar">اطلب كود التفعيل</span><span class="en">Get your unlock code</span></a>
+      </div>
+    </div>
+    <div>
+      <h2><span class="ar">كيف تبدأ</span><span class="en">How it works</span></h2>
+      <ol class="steps">
+        <li><div><b class="ar">حمّلها من متجر Connect IQ</b><b class="en">Install from the Connect IQ store</b><span class="ar">ابحث عن Sakina أو Horizon في تطبيق Connect IQ على جوالك.</span><span class="en">Search for Sakina or Horizon in the Connect IQ app on your phone.</span></div></li>
+        <li><div><b class="ar">جرّبها 3 أيام كاملة</b><b class="en">Use it free for 3 days</b><span class="ar">كل الأشكال والميزات مفتوحة.</span><span class="en">Every style and feature is open.</span></div></li>
+        <li><div><b class="ar">أرسل «رقم جهازك»</b><b class="en">Send your device code</b><span class="ar">يظهر على الساعة بعد التجربة. أرسله واتساب مع الدفع.</span><span class="en">It appears on the watch after the trial. Send it with your payment.</span></div></li>
+        <li><div><b class="ar">اكتب الكود في Garmin Connect</b><b class="en">Enter the code in Garmin Connect</b><span class="ar">الجهاز ← الواجهات ← سكينة ← الإعدادات ← كود التفعيل.</span><span class="en">Device → Watch faces → Sakina → Settings → Unlock code.</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:#0d1228">
+  <div class="wrap">
+    <h2><span class="ar">أسئلة</span><span class="en">Questions</span></h2>
+    <details><summary><span class="ar">هل تشتغل على ساعتي؟</span><span class="en">Will it run on my watch?</span></summary><p class="devices"><span class="ar">فينكس 6 و7 و8 و9 بكل مقاساتها، فينكس E، وإبيكس برو. الشكل الكلاسيكي يحتاج فينكس 7 أو أحدث.</span><span class="en">Fenix 6, 7, 8 and 9 in every size, Fenix E and Epix Pro. The Classic style needs a Fenix 7 or newer.</span></p></details>
+    <details><summary><span class="ar">أنا مو مسلم، تناسبني؟</span><span class="en">I'm not Muslim. Is it for me?</span></summary><p><span class="ar">أكيد. حمّل Horizon: نفس التصميم بدون أي مواقيت أو أذان، بسماء وشمس وقمر وبياناتك الصحية.</span><span class="en">Absolutely. Install Horizon: the same design with no prayer times or adhan, just sky, sun, moon and your health data.</span></p></details>
+    <details><summary><span class="ar">تقدر الواجهة تأذّن بصوت؟</span><span class="en">Can it play the adhan?</span></summary><p><span class="ar">واجهات قارمن ما تقدر تصدر صوت، فعندنا «منبّه سكينة» المجاني: يهتز وينغّم عند الأذان والإقامة. افتحه مرة بعد التثبيت ومرة كل أسبوع.</span><span class="en">Garmin faces can't make sound, so the free Sakina Alert app vibrates and chimes at adhan and iqama. Open it once after installing and about once a week.</span></p></details>
+    <details><summary><span class="ar">ساكن في شمال أوروبا أو كندا، المواقيت تضبط؟</span><span class="en">I live far north. Do the times work?</span></summary><p><span class="ar">نعم، فيها معالجة لخطوط العرض العليا وما وراء الدائرة القطبية، وتعديل كل صلاة بالدقائق ليطابق مسجدك.</span><span class="en">Yes, with high-latitude rules beyond the Arctic Circle, and per-prayer minute adjustments to match your mosque.</span></p></details>
+    <details><summary><span class="ar">ليش الدفع خارج المتجر؟</span><span class="en">Why pay outside the store?</span></summary><p><span class="ar">نظام الدفع في متجر قارمن غير متاح للمطورين في السعودية حاليًا، فالتطبيق مجاني بالمتجر والتفعيل بكود مربوط بساعتك.</span><span class="en">Garmin's in-store payments aren't available to developers in Saudi Arabia yet, so the app is free in the store and unlocked with a code tied to your watch.</span></p></details>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <span class="ar">سكينة وHorizon — تصميم وتطوير مستقل من السعودية</span><span class="en">Sakina & Horizon, independent design from Saudi Arabia</span>
+    <span><a href="https://wa.me/966535677847" target="_blank" rel="noopener">WhatsApp</a></span>
+    <span class="ar">قارمن وFenix علامات تجارية لشركة Garmin، والواجهة متوافقة معها وليست منها.</span><span class="en">Garmin and Fenix are trademarks of Garmin Ltd. This face is compatible with, not made by, Garmin.</span>
+  </div>
+</footer>
+
+<script>
+{
+const SHOTS = {
+  pray: [["ar_horizon","الأفق","Horizon"],["ar_classic","كلاسيكي","Classic"],["ar_sadu","سدو","Sadu"],["ar_sadu_an","سدو عقارب","Sadu analog"],["ar_hybrid","هجين","Hybrid"],["ar_digital","أرقام","Digital"],["tr_classic","كلاسيكي بالتركي","Classic in Turkish"]],
+  face: [["en_horizon","الأفق بدون صلوات","Horizon"],["en_classic","كلاسيكي بدون صلوات","Classic, face only"],["en_digital","أرقام","Digital"],["en_analog","عقارب","Analog"]]
+};
+const GALLERY = [["ar_classic","كلاسيكي","Classic","دوائر فرعية للوقت والتاريخ والصلاة","Sub-dials for time, date and prayer"],["ar_horizon","الأفق","Horizon","سماء حيّة وشمس وقمر","Living sky, sun and moon"],["ar_sadu","سدو","Sadu","نقشة نجدية بالأرقام","Najdi pattern, digital"],["ar_sadu_an","سدو عقارب","Sadu analog","عقارب شبه شفافة","Glass hands"],["ar_digital","أرقام","Digital","وقت كبير واضح","Large, clear time"],["en_analog","عقارب","Analog","عقارب سيف","Sword hands"],["ar_hybrid","هجين","Hybrid","عقارب وأرقام","Hands and digits"]];
+let lang = "ar", mode = "pray", idx = 0, timer = null;
+const $ = id => document.getElementById(id);
+const shot = $("shot"), dots = $("dots"), cap = $("cap");
+function show(i){
+  const list = SHOTS[mode]; idx = (i + list.length) % list.length;
+  const [f, ar, en] = list[idx];
+  shot.style.opacity = 0;
+  setTimeout(() => { shot.src = "img/" + f + ".png"; shot.alt = lang === "ar" ? ar : en; shot.style.opacity = 1; }, 220);
+  cap.textContent = lang === "ar" ? ar : en;
+  [...dots.children].forEach((d, k) => d.setAttribute("aria-current", k === idx));
+}
+function buildDots(){
+  dots.innerHTML = SHOTS[mode].map((s, k) => `<button type="button" aria-label="${s[2]}"></button>`).join("");
+  [...dots.children].forEach((d, k) => d.onclick = () => { show(k); restart(); });
+}
+function restart(){ clearInterval(timer); if (!matchMedia("(prefers-reduced-motion: reduce)").matches) timer = setInterval(() => show(idx + 1), 3500); }
+function setMode(m){
+  mode = m; document.body.className = "mode-" + m;
+  $("mPray").setAttribute("aria-pressed", m === "pray"); $("mFace").setAttribute("aria-pressed", m === "face");
+  $("storeBtn").href = "https://apps.garmin.com/search?keyword=" + (m === "pray" ? "sakina" : "horizon%20sun%20moon");
+  buildDots(); show(0); restart();
+}
+function setLang(l){
+  lang = l; document.documentElement.lang = l; document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+  $("langBtn").textContent = l === "ar" ? "English" : "العربية";
+  document.title = l === "ar" ? "سكينة | Sakina" : "Sakina & Horizon for Garmin";
+  const msg = l === "ar" ? "السلام عليكم، أبي كود تفعيل سكينة. رقم جهازي: " : "Hi, I'd like an unlock code for Sakina/Horizon. My device code: ";
+  $("waBtn").href = "https://wa.me/966535677847?text=" + encodeURIComponent(msg);
+  $("gallery").innerHTML = GALLERY.map(g => `<div class="st"><img src="img/${g[0]}.png" alt="${l === "ar" ? g[1] : g[2]}" loading="lazy"><b>${l === "ar" ? g[1] : g[2]}</b><span>${l === "ar" ? g[3] : g[4]}</span></div>`).join("");
+  show(idx);
+}
+// السماء حسب وقت الزائر، مثل واجهة الأفق
+function sky(){
+  const h = new Date().getHours() + new Date().getMinutes() / 60, r = document.documentElement.style;
+  const P = h < 4.5 ? ["#060a1c","#141a3a","#2a2650",1] : h < 6.5 ? ["#1b2350","#5a4a7e","#e08a6a",.5] : h < 15.5 ? ["#2f6fb8","#79b3e3","#cfe4f2",0] : h < 18 ? ["#3b4f8c","#c0708a","#f2b46a",.15] : h < 19.5 ? ["#1a1f48","#4a3a6e","#9a5a6e",.6] : ["#0b1430","#24305e","#3a3560",1];
+  r.setProperty("--sky1", P[0]); r.setProperty("--sky2", P[1]); r.setProperty("--sky3", P[2]); r.setProperty("--stars", P[3]);
+}
+function stars(){
+  const s = $("stars"); let seed = 7, out = "";
+  const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  for (let i = 0; i < 90; i++) out += `<circle cx="${(rnd()*100).toFixed(2)}%" cy="${(rnd()*62).toFixed(2)}%" r="${(rnd()*1.3+.3).toFixed(2)}" fill="#fff" opacity="${(rnd()*.7+.2).toFixed(2)}"/>`;
+  s.innerHTML = out;
+}
+$("mPray").onclick = () => setMode("pray");
+$("mFace").onclick = () => setMode("face");
+$("langBtn").onclick = () => setLang(lang === "ar" ? "en" : "ar");
+const q = new URLSearchParams(location.search);
+stars(); sky(); setInterval(sky, 600000);
+setLang(q.get("lang") === "en" || (!q.get("lang") && !/^ar/.test(navigator.language || "")) ? "en" : "ar");
+setMode(q.get("mode") === "face" ? "face" : "pray");
+}
+</script>
+</body>
+</html>
