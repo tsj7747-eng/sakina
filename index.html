@@ -89,6 +89,9 @@ details{border-bottom:1px solid var(--line);padding:16px 0}
 summary{cursor:pointer;font-weight:600;font-size:17px}
 details p{color:var(--soft);margin:10px 0 0}
 .devices{color:var(--soft);font-size:15px}
+.reals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.reals img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:18px}
+@media(max-width:700px){.reals{grid-template-columns:repeat(2,minmax(0,1fr))}}
 footer{background:#070a18;color:var(--soft);font-size:14.5px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
 [lang=en] .ar,[lang=ar] .en{display:none}
@@ -151,6 +154,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
     <h2><span class="ar">سبعة أشكال في واجهة وحدة</span><span class="en">Seven styles in one face</span></h2>
     <p class="sub"><span class="ar">من الكلاسيكي بدوائره الفرعية إلى نقشة السدو النجدية إلى الأفق. اختر الشكل واللون من تطبيق Garmin Connect.</span><span class="en">From the Classic with sub-dials to the Najdi Sadu pattern to Horizon. Pick style and colour in the Garmin Connect app.</span></p>
     <div class="styles" id="gallery"></div>
+  </div>
+</section>
+
+<section class="band" id="real" style="background:#0b0f1e">
+  <div class="wrap">
+    <h2><span class="ar">على معصم حقيقي</span><span class="en">On a real wrist</span></h2>
+    <p class="sub"><span class="ar">صور من فينكس 8 بدون تعديل.</span><span class="en">Unedited photos from a Fenix 8.</span></p>
+    <div class="reals"><img src="img/real_sadu.jpg" alt="Sadu analog" loading="lazy"><img src="img/real_digital.jpg" alt="Digital" loading="lazy"><img src="img/real_classic.jpg" alt="Classic" loading="lazy"><img src="img/real_analog.jpg" alt="Analog" loading="lazy"></div>
   </div>
 </section>
 
