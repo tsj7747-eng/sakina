@@ -131,7 +131,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
         <button class="opt" id="mFace" type="button" aria-pressed="false"><b class="ar">أبي الواجهة فقط</b><b class="en">Just the watch face</b><span class="ar">Horizon: سماء، شمس وقمر، شروق وغروب</span><span class="en">Horizon: sky, sun & moon, sunrise & sunset</span></button>
       </div>
       <div class="cta">
-        <a class="btn gold" id="storeBtn" href="https://apps.garmin.com/search?keyword=sakina" target="_blank" rel="noopener"><span class="ar">جرّبها مجانًا 3 أيام</span><span class="en">Free 3-day trial</span></a>
+        <a class="btn gold" id="storeBtn" href="https://apps.garmin.com/apps/94eb7e35-53ea-40e2-ab83-82f44ef9f755" target="_blank" rel="noopener"><span class="ar">جرّبها مجانًا 3 أيام</span><span class="en">Free 3-day trial</span></a>
         <a class="btn ghost" href="#price"><span class="ar">السعر والتفعيل</span><span class="en">Price & unlock</span></a>
       </div>
       <p class="note"><span class="ar">تقدر تغيّر رأيك أي وقت: «الوضع» في الإعدادات يشغّل المواقيت أو يطفيها.</span><span class="en">Change your mind anytime: Settings → Mode turns prayer times on or off.</span></p>
@@ -256,7 +256,7 @@ function restart(){ clearInterval(timer); if (!matchMedia("(prefers-reduced-moti
 function setMode(m){
   mode = m; document.body.className = "mode-" + m;
   $("mPray").setAttribute("aria-pressed", m === "pray"); $("mFace").setAttribute("aria-pressed", m === "face");
-  $("storeBtn").href = "https://apps.garmin.com/search?keyword=" + (m === "pray" ? "sakina" : "horizon%20sun%20moon");
+  $("storeBtn").href = m === "pray" ? "https://apps.garmin.com/apps/94eb7e35-53ea-40e2-ab83-82f44ef9f755" : "https://apps.garmin.com/search?keyword=horizon%20sun%20moon";
   buildDots(); show(0); restart();
 }
 function setLang(l){
